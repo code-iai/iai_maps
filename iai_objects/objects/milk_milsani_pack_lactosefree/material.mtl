@@ -1,0 +1,9 @@
+# Corrected copy of the KIRI Engine scan: z up, bottom 7 x 7 cm, 23 cm high, origin at the middle of the bottom.
+
+newmtl 3DModel
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+Ns 0.0
+illum 1
+map_Kd textured.jpg
