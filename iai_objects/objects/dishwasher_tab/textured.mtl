@@ -1,0 +1,9 @@
+# Dishwasher tab, KIRI Engine LiDAR scan
+
+newmtl Material_0
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ns 0.000000
+illum 1
+map_Kd texture_map.png
